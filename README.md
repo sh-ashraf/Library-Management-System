@@ -43,7 +43,7 @@ A RESTful backend for managing library operations, built with **Node.js**, **Exp
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/library-management-system.git
+git clone https://github.com/sh-ashraf/Library-Management-System.git
 cd library-management-system
 ```
 
@@ -135,8 +135,9 @@ This project is licensed under the [ISC License](LICENSE).
 
 ## Author
 
-- [Your Name](https://github.com/yourusername)
+- [Shehab El-Dein Ashraf](https://github.com/sh-ashraf)
 
 ---
+
 
 > **Note:** For any issues or contributions, please open an issue or submit a pull
